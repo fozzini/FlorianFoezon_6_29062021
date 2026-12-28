@@ -1,2 +1,30 @@
-Depuis quelques semaines, vous êtes développeur junior chez Techasite, une société de conseil spécialisée dans le développement de sites web et d'applications mobiles.
-Avec votre cheffe Amanda et le Designer UI, vous venez de faire une réunion de lancement du projet avec un nouveau client, FishEye. FishEye est un site web qui permet aux photographes indépendants de présenter leurs meilleurs travaux. Ils ont récemment levé des fonds et aimeraient mettre à jour leur site web. 
+# FishEye
+
+🇬🇧 Portfolio site for photographers, usable with the keyboard.
+
+🇫🇷 Site de portfolios de photographes, utilisable au clavier.
+
+## Features
+
+- Photographer pages generated from a JSON file
+- Factory pattern for images and videos
+- Lightbox, likes and contact form
+- ARIA labels and keyboard focus
+
+## Stack
+
+JavaScript (ES modules), Sass
+
+## Run it
+
+Serve the folder, then open the address shown:
+
+```bash
+npx serve .
+```
+
+## Context
+
+Front-End Developer training at OpenClassrooms, 2021-2022. Brief and mock-ups supplied by OpenClassrooms, code by Florian Foezon.
+
+[foezon.com](https://foezon.com)
