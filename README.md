@@ -4,6 +4,8 @@
 
 🇫🇷 Site de portfolios de photographes, utilisable au clavier.
 
+<p dir="rtl">🇸🇦 موقع لعرض أعمال مصورين، يمكن استخدامه بلوحة المفاتيح.</p>
+
 ## Features
 
 - Photographer pages generated from a JSON file
